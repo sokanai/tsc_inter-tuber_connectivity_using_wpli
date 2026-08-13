@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tsc-intertuber-wpli"
+version = "1.0.0"
+description = "Weighted phase-lag index analysis for inter-tuber SEEG connectivity in TSC"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = [
+  "numpy>=1.24",
+  "pandas>=2.0",
+  "scipy>=1.10",
+  "scikit-learn>=1.2",
+  "mne>=1.6",
+  "mne-connectivity>=0.7",
+  "openpyxl>=3.1",
+  "xlsxwriter>=3.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+tsc-compute-wpli = "tsc_wpli.cli_compute:main"
+tsc-analyse-primary = "tsc_wpli.cli_analyse:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,4 @@
+subject_id,study_id,wpli_file,channel_file,outcome_group,es_history,use_surgical,use_es_intertuber,use_cm
+sub-001,study-preop,derived/sub-001_preop_wPLI.xlsx,private/sub-001_preop_channels.csv,Poor,ES+,1,0,0
+sub-001,study-secondary,derived/sub-001_secondary_wPLI.xlsx,private/sub-001_secondary_channels.csv,,ES+,0,1,1
+sub-002,study-preop,derived/sub-002_wPLI.xlsx,private/sub-002_channels.csv,Good,ES-,1,1,1
